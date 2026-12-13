@@ -17,16 +17,12 @@ namespace WebDogApp.Controllers
         {
             return View();
         }
-        public IActionResult About()
-        {
-            return View();
-        }
 
-        public IActionResult Privacy()
+        public IActionResult Accessories()
         {
             return View();
         }
-        public IActionResult Contact()
+        public IActionResult Contacts()
         {
             return View();
         }

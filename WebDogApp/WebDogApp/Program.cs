@@ -5,6 +5,7 @@ using WebDogApp.Infrastructure.Data;
 namespace WebDogApp
 {
     public class Program
+
     {
         public static void Main(string[] args)
         {
